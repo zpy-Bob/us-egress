@@ -12,16 +12,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: egress check
-        run: |
-          curl -s https://ipinfo.io/json || true
-
       - name: install
         run: |
           set -euo pipefail
           curl -fsSL https://sing-box.app/install.sh | sudo bash
-          sudo curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 || true
-          sudo chmod +x /usr/local/bin/cloudflared || true
           sing-box version | head -1
 
       - name: configure
@@ -37,35 +31,64 @@ jobs:
 
       - name: tunnel and hold
         run: |
-          set -euo pipefail
+          set -uo pipefail
+          curl -s https://ipinfo.io/json || true
           mkdir -p ~/.ssh
           [ -f ~/.ssh/id_ed25519 ] || ssh-keygen -t ed25519 -N '' -f ~/.ssh/id_ed25519 >/dev/null 2>&1
-          SSHOPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ExitOnForwardFailure=yes"
-          nohup ssh $SSHOPTS -R 80:localhost:8080 nokey@localhost.run > /tmp/t1.log 2>&1 &
-          nohup ssh $SSHOPTS -R 80:localhost:8080 serveo.net > /tmp/t2.log 2>&1 &
-          nohup cloudflared tunnel --url http://127.0.0.1:8080 --no-autoupdate > /tmp/t3.log 2>&1 &
-          URL=""
-          for i in $(seq 1 50); do
-            URL=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|trycloudflare\.com)' /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null | head -1 || true)
-            [ -n "$URL" ] && break
-            sleep 3
-          done
-          if [ -z "$URL" ]; then
-            echo "=== no tunnel came up ==="
-            echo "--- t1 localhost.run ---"; tail -n 15 /tmp/t1.log || true
-            echo "--- t2 serveo ---"; tail -n 15 /tmp/t2.log || true
-            echo "--- t3 cloudflared ---"; tail -n 15 /tmp/t3.log || true
-            exit 1
-          fi
-          HOST="${URL#https://}"
-          echo "NODE_HOST=$HOST" >> "$GITHUB_ENV"
-          LINK="vless://${NODE_UUID}@${HOST}:443?encryption=none&security=tls&type=ws&host=${HOST}&path=%2F&sni=${HOST}&fp=chrome#US-Actions"
-          printf '%s\n' "$LINK" > endpoint.txt
           git config user.name "gh-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add endpoint.txt
-          git commit -m "endpoint up" || true
-          git push || true
-          echo "::notice title=node::$LINK"
-          echo "SERVING $HOST"
-          sleep 19800
+
+          SSHOPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ExitOnForwardFailure=yes"
+
+          publish() {
+            local url="$1"
+            local host="${url#https://}"
+            local link="vless://${NODE_UUID}@${host}:443?encryption=none&security=tls&type=ws&host=${host}&path=%2F&sni=${host}&fp=chrome#US-Actions"
+            printf '%s\n' "$link" > endpoint.txt
+            git add endpoint.txt
+            git commit -q -m "endpoint $host" || true
+            git push -q || true
+            echo "PUBLISHED $link"
+          }
+
+          DEADLINE=$(( $(date +%s) + 19500 ))
+          ROUND=0
+          while [ "$(date +%s)" -lt "$DEADLINE" ]; do
+            ROUND=$((ROUND+1))
+            echo "=== round $ROUND ==="
+            pkill -f 'ssh .*localhost\.run' 2>/dev/null || true
+            pkill -f 'ssh .*serveo\.net' 2>/dev/null || true
+            pkill -f 'ssh .*pinggy\.io' 2>/dev/null || true
+            sleep 1
+
+            nohup ssh $SSHOPTS -R 80:localhost:8080 nokey@localhost.run > /tmp/t1.log 2>&1 &
+            nohup ssh $SSHOPTS -R 80:localhost:8080 serveo.net > /tmp/t2.log 2>&1 &
+            nohup ssh $SSHOPTS -p 443 -R0:localhost:8080 a.pinggy.io > /tmp/t3.log 2>&1 &
+
+            URL=""
+            for i in $(seq 1 45); do
+              URL=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|a\.pinggy\.link|pinggy\.link)' /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null | head -1 || true)
+              [ -n "$URL" ] && break
+              sleep 2
+            done
+
+            if [ -z "$URL" ]; then
+              echo "no tunnel this round:"
+              tail -n 6 /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null || true
+              sleep 20
+              continue
+            fi
+
+            publish "$URL"
+
+            # supervise: ssh keeps the forward alive; ServerAliveInterval drops it in ~60s
+            for k in $(seq 1 60); do
+              sleep 20
+              if ! pgrep -f 'ssh .*(localhost\.run|serveo\.net|pinggy\.io)' >/dev/null; then
+                echo "tunnel died, reopening"
+                break
+              fi
+              if [ "$(date +%s)" -ge "$DEADLINE" ]; then break; fi
+            done
+          done
+          echo "deadline reached"
