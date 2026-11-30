@@ -20,9 +20,8 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL https://sing-box.app/install.sh | sudo bash
-          sudo curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
-          sudo chmod +x /usr/local/bin/cloudflared
-          cloudflared --version
+          sudo curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 || true
+          sudo chmod +x /usr/local/bin/cloudflared || true
           sing-box version | head -1
 
       - name: configure
@@ -35,34 +34,38 @@ jobs:
           sudo systemctl restart sing-box
           sleep 2
           sudo systemctl is-active sing-box
-          echo "--- listening ---"
-          ss -tlnp | grep 8080 || true
 
-      - name: tunnel
+      - name: tunnel and hold
         run: |
           set -euo pipefail
-          nohup cloudflared tunnel --url http://127.0.0.1:8080 --no-autoupdate > /tmp/cf.log 2>&1 &
+          mkdir -p ~/.ssh
+          [ -f ~/.ssh/id_ed25519 ] || ssh-keygen -t ed25519 -N '' -f ~/.ssh/id_ed25519 >/dev/null 2>&1
+          SSHOPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ExitOnForwardFailure=yes"
+          nohup ssh $SSHOPTS -R 80:localhost:8080 nokey@localhost.run > /tmp/t1.log 2>&1 &
+          nohup ssh $SSHOPTS -R 80:localhost:8080 serveo.net > /tmp/t2.log 2>&1 &
+          nohup cloudflared tunnel --url http://127.0.0.1:8080 --no-autoupdate > /tmp/t3.log 2>&1 &
           URL=""
-          for i in $(seq 1 40); do
-            URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/cf.log | head -1 || true)
+          for i in $(seq 1 50); do
+            URL=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|trycloudflare\.com)' /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null | head -1 || true)
             [ -n "$URL" ] && break
             sleep 3
           done
-          if [ -z "$URL" ]; then echo "tunnel did not come up"; cat /tmp/cf.log; exit 1; fi
+          if [ -z "$URL" ]; then
+            echo "=== no tunnel came up ==="
+            echo "--- t1 localhost.run ---"; tail -n 15 /tmp/t1.log || true
+            echo "--- t2 serveo ---"; tail -n 15 /tmp/t2.log || true
+            echo "--- t3 cloudflared ---"; tail -n 15 /tmp/t3.log || true
+            exit 1
+          fi
           HOST="${URL#https://}"
           echo "NODE_HOST=$HOST" >> "$GITHUB_ENV"
           LINK="vless://${NODE_UUID}@${HOST}:443?encryption=none&security=tls&type=ws&host=${HOST}&path=%2F&sni=${HOST}&fp=chrome#US-Actions"
           printf '%s\n' "$LINK" > endpoint.txt
-          printf '%s\n' "$HOST" >> endpoint.txt
           git config user.name "gh-actions"
           git config user.email "actions@users.noreply.github.com"
           git add endpoint.txt
           git commit -m "endpoint up" || true
           git push || true
           echo "::notice title=node::$LINK"
-          echo "LINK=$LINK"
-
-      - name: hold
-        run: |
-          echo "serving on ${{ env.NODE_HOST }}"
+          echo "SERVING $HOST"
           sleep 19800
