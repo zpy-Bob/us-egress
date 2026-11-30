@@ -1,0 +1,68 @@
+name: us-egress-node
+
+on:
+  workflow_dispatch:
+
+jobs:
+  serve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: egress check
+        run: |
+          curl -s https://ipinfo.io/json || true
+
+      - name: install
+        run: |
+          set -euo pipefail
+          curl -fsSL https://sing-box.app/install.sh | sudo bash
+          sudo curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+          sudo chmod +x /usr/local/bin/cloudflared
+          cloudflared --version
+          sing-box version | head -1
+
+      - name: configure
+        run: |
+          set -euo pipefail
+          UUID="$(sing-box generate uuid)"
+          echo "NODE_UUID=$UUID" >> "$GITHUB_ENV"
+          printf '{"log":{"level":"warn","timestamp":true},"inbounds":[{"type":"vless","tag":"in","listen":"127.0.0.1","listen_port":8080,"users":[{"uuid":"%s"}],"transport":{"type":"ws","path":"/"}}],"outbounds":[{"type":"direct","tag":"direct"}]}' "$UUID" | sudo tee /etc/sing-box/config.json > /dev/null
+          sudo systemctl enable sing-box || true
+          sudo systemctl restart sing-box
+          sleep 2
+          sudo systemctl is-active sing-box
+          echo "--- listening ---"
+          ss -tlnp | grep 8080 || true
+
+      - name: tunnel
+        run: |
+          set -euo pipefail
+          nohup cloudflared tunnel --url http://127.0.0.1:8080 --no-autoupdate > /tmp/cf.log 2>&1 &
+          URL=""
+          for i in $(seq 1 40); do
+            URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/cf.log | head -1 || true)
+            [ -n "$URL" ] && break
+            sleep 3
+          done
+          if [ -z "$URL" ]; then echo "tunnel did not come up"; cat /tmp/cf.log; exit 1; fi
+          HOST="${URL#https://}"
+          echo "NODE_HOST=$HOST" >> "$GITHUB_ENV"
+          LINK="vless://${NODE_UUID}@${HOST}:443?encryption=none&security=tls&type=ws&host=${HOST}&path=%2F&sni=${HOST}&fp=chrome#US-Actions"
+          printf '%s\n' "$LINK" > endpoint.txt
+          printf '%s\n' "$HOST" >> endpoint.txt
+          git config user.name "gh-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add endpoint.txt
+          git commit -m "endpoint up" || true
+          git push || true
+          echo "::notice title=node::$LINK"
+          echo "LINK=$LINK"
+
+      - name: hold
+        run: |
+          echo "serving on ${{ env.NODE_HOST }}"
+          sleep 19800
