@@ -1,1 +1,1 @@
-vless://491e3a2f-8585-40ba-9158-7f12f35c67fe@fc9711bd79abcc.app.lhr.life:443?encryption=none&security=tls&type=ws&host=fc9711bd79abcc.app.lhr.life&path=%2F&sni=fc9711bd79abcc.app.lhr.life&fp=chrome#US-Actions
+vless://491e3a2f-8585-40ba-9158-7f12f35c67fe@0113030c132bcb.app.lhr.life:443?encryption=none&security=tls&type=ws&host=0113030c132bcb.app.lhr.life&path=%2F&sni=0113030c132bcb.app.lhr.life&fp=chrome#US-Actions
