@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@67c13b8e5acdaf.app.lhr.life:443?encryption=none&security=tls&type=ws&host=67c13b8e5acdaf.app.lhr.life&path=%2F&sni=67c13b8e5acdaf.app.lhr.life&fp=chrome#US-67c13b8e
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@warcraft-scanner-heather-courts.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=warcraft-scanner-heather-courts.trycloudflare.com&path=%2F&sni=warcraft-scanner-heather-courts.trycloudflare.com&fp=chrome#US-warcraft
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@aacc4d3bc5768e.app.lhr.life:443?encryption=none&security=tls&type=ws&host=aacc4d3bc5768e.app.lhr.life&path=%2F&sni=aacc4d3bc5768e.app.lhr.life&fp=chrome#US-aacc4d3b
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@targeted-grove-tour-myth.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=targeted-grove-tour-myth.trycloudflare.com&path=%2F&sni=targeted-grove-tour-myth.trycloudflare.com&fp=chrome#US-targeted
