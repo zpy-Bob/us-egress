@@ -32,23 +32,26 @@ jobs:
       - name: tunnel and hold
         run: |
           set -uo pipefail
-          curl -s https://ipinfo.io/json || true
+          curl -s --max-time 10 https://ipinfo.io/json || true
           mkdir -p ~/.ssh
           [ -f ~/.ssh/id_ed25519 ] || ssh-keygen -t ed25519 -N '' -f ~/.ssh/id_ed25519 >/dev/null 2>&1
           git config user.name "gh-actions"
           git config user.email "actions@users.noreply.github.com"
-
           SSHOPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ExitOnForwardFailure=yes"
 
-          publish() {
-            local url="$1"
-            local host="${url#https://}"
-            local link="vless://${NODE_UUID}@${host}:443?encryption=none&security=tls&type=ws&host=${host}&path=%2F&sni=${host}&fp=chrome#US-Actions"
-            printf '%s\n' "$link" > endpoint.txt
+          publish_all() {
+            : > endpoint.txt
+            local i=1
+            for host in "$@"; do
+              [ -z "$host" ] && continue
+              printf 'vless://%s@%s:443?encryption=none&security=tls&type=ws&host=%s&path=%%2F&sni=%s&fp=chrome#US-%s\n' \
+                "$NODE_UUID" "$host" "$host" "$host" "$(echo $host | cut -c1-8)" >> endpoint.txt
+              i=$((i+1))
+            done
+            echo "--- endpoint.txt ---"; cat endpoint.txt
             git add endpoint.txt
-            git commit -q -m "endpoint $host" || true
+            git commit -q -m "endpoints $(date +%s)" || true
             git push -q || true
-            echo "PUBLISHED $link"
           }
 
           DEADLINE=$(( $(date +%s) + 19500 ))
@@ -65,28 +68,26 @@ jobs:
             nohup ssh $SSHOPTS -R 80:localhost:8080 serveo.net > /tmp/t2.log 2>&1 &
             nohup ssh $SSHOPTS -p 443 -R0:localhost:8080 a.pinggy.io > /tmp/t3.log 2>&1 &
 
-            URL=""
-            for i in $(seq 1 45); do
-              URL=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|a\.pinggy\.link|pinggy\.link)' /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null | head -1 || true)
-              [ -n "$URL" ] && break
+            # 缁欎笁涓毀閬?60 绉掗檰缁笂鎶ュ煙鍚?            HOSTS=""
+            for i in $(seq 1 30); do
               sleep 2
+              HOSTS=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|a\.pinggy\.link|pinggy\.link)' /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null \
+                      | sed 's|https://||' | sort -u | tr '\n' ' ')
+              [ -n "$HOSTS" ] && break
             done
 
-            if [ -z "$URL" ]; then
-              echo "no tunnel this round:"
-              tail -n 6 /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null || true
-              sleep 20
-              continue
+            if [ -z "$HOSTS" ]; then
+              echo "no tunnel this round:"; tail -n 5 /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null || true
+              sleep 20; continue
             fi
 
-            publish "$URL"
+            echo "hosts: $HOSTS"
+            publish_all $HOSTS
 
-            # supervise: ssh keeps the forward alive; ServerAliveInterval drops it in ~60s
-            for k in $(seq 1 60); do
+            for k in $(seq 1 90); do
               sleep 20
               if ! pgrep -f 'ssh .*(localhost\.run|serveo\.net|pinggy\.io)' >/dev/null; then
-                echo "tunnel died, reopening"
-                break
+                echo "all tunnels died, reopening"; break
               fi
               if [ "$(date +%s)" -ge "$DEADLINE" ]; then break; fi
             done
