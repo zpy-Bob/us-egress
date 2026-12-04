@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@0b8de01a5c805d.app.lhr.life:443?encryption=none&security=tls&type=ws&host=0b8de01a5c805d.app.lhr.life&path=%2F&sni=0b8de01a5c805d.app.lhr.life&fp=chrome#US-0b8de01a
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@investments-purchases-grab-court.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=investments-purchases-grab-court.trycloudflare.com&path=%2F&sni=investments-purchases-grab-court.trycloudflare.com&fp=chrome#US-investme
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@73318b9f3da705.app.lhr.life:443?encryption=none&security=tls&type=ws&host=73318b9f3da705.app.lhr.life&path=%2F&sni=73318b9f3da705.app.lhr.life&fp=chrome#US-73318b9f
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@leather-cartridges-pan-private.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=leather-cartridges-pan-private.trycloudflare.com&path=%2F&sni=leather-cartridges-pan-private.trycloudflare.com&fp=chrome#US-leather-
