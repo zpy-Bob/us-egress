@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@6338bb565f11f2.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6338bb565f11f2.app.lhr.life&path=%2F&sni=6338bb565f11f2.app.lhr.life&fp=chrome#US-6338bb56
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@refine-while-condos-nerve.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=refine-while-condos-nerve.trycloudflare.com&path=%2F&sni=refine-while-condos-nerve.trycloudflare.com&fp=chrome#US-refine-w
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@0b8de01a5c805d.app.lhr.life:443?encryption=none&security=tls&type=ws&host=0b8de01a5c805d.app.lhr.life&path=%2F&sni=0b8de01a5c805d.app.lhr.life&fp=chrome#US-0b8de01a
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@investments-purchases-grab-court.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=investments-purchases-grab-court.trycloudflare.com&path=%2F&sni=investments-purchases-grab-court.trycloudflare.com&fp=chrome#US-investme
