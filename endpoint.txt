@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@73318b9f3da705.app.lhr.life:443?encryption=none&security=tls&type=ws&host=73318b9f3da705.app.lhr.life&path=%2F&sni=73318b9f3da705.app.lhr.life&fp=chrome#US-73318b9f
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@leather-cartridges-pan-private.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=leather-cartridges-pan-private.trycloudflare.com&path=%2F&sni=leather-cartridges-pan-private.trycloudflare.com&fp=chrome#US-leather-
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@dee7b51e56dee0.app.lhr.life:443?encryption=none&security=tls&type=ws&host=dee7b51e56dee0.app.lhr.life&path=%2F&sni=dee7b51e56dee0.app.lhr.life&fp=chrome#US-dee7b51e
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@engineer-into-wives-week.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=engineer-into-wives-week.trycloudflare.com&path=%2F&sni=engineer-into-wives-week.trycloudflare.com&fp=chrome#US-engineer
