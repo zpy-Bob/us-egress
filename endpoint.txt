@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@50ec9023917e0d.app.lhr.life:443?encryption=none&security=tls&type=ws&host=50ec9023917e0d.app.lhr.life&path=%2F&sni=50ec9023917e0d.app.lhr.life&fp=chrome#US-50ec9023
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@hill-oxygen-corp-sets.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=hill-oxygen-corp-sets.trycloudflare.com&path=%2F&sni=hill-oxygen-corp-sets.trycloudflare.com&fp=chrome#US-hill-oxy
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@b077b09400c047.app.lhr.life:443?encryption=none&security=tls&type=ws&host=b077b09400c047.app.lhr.life&path=%2F&sni=b077b09400c047.app.lhr.life&fp=chrome#US-b077b094
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@dakota-lenses-clear-manitoba.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=dakota-lenses-clear-manitoba.trycloudflare.com&path=%2F&sni=dakota-lenses-clear-manitoba.trycloudflare.com&fp=chrome#US-dakota-l
