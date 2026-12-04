@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@aacc4d3bc5768e.app.lhr.life:443?encryption=none&security=tls&type=ws&host=aacc4d3bc5768e.app.lhr.life&path=%2F&sni=aacc4d3bc5768e.app.lhr.life&fp=chrome#US-aacc4d3b
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@targeted-grove-tour-myth.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=targeted-grove-tour-myth.trycloudflare.com&path=%2F&sni=targeted-grove-tour-myth.trycloudflare.com&fp=chrome#US-targeted
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@373b5376d5af6a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=373b5376d5af6a.app.lhr.life&path=%2F&sni=373b5376d5af6a.app.lhr.life&fp=chrome#US-373b5376
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@adequate-mitchell-cord-kills.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=adequate-mitchell-cord-kills.trycloudflare.com&path=%2F&sni=adequate-mitchell-cord-kills.trycloudflare.com&fp=chrome#US-adequate
