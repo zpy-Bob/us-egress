@@ -16,7 +16,10 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL https://sing-box.app/install.sh | sudo bash
+          sudo curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 || true
+          sudo chmod +x /usr/local/bin/cloudflared || true
           sing-box version | head -1
+          cloudflared --version || true
 
       - name: configure
         run: |
@@ -61,23 +64,38 @@ jobs:
             echo "=== round $ROUND ==="
             pkill -f 'ssh .*localhost\.run' 2>/dev/null || true
             pkill -f 'ssh .*serveo\.net' 2>/dev/null || true
-            pkill -f 'ssh .*pinggy\.io' 2>/dev/null || true
+            pkill -f 'cloudflared tunnel' 2>/dev/null || true
             sleep 1
+
+            # Cloudflare 闅ч亾璐ㄩ噺鏈€濂斤紙杈圭紭灏辫繎鎺ュ叆锛夛紝浣?quick tunnel 甯歌 429 闄愭祦锛屽閲嶈瘯鍑犳
+            CF_URL=""
+            for a in $(seq 1 12); do
+              nohup cloudflared tunnel --url http://127.0.0.1:8080 --no-autoupdate > /tmp/cf.log 2>&1 &
+              CFPID=$!
+              for j in $(seq 1 8); do
+                sleep 3
+                CF_URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/cf.log 2>/dev/null | head -1 || true)
+                [ -n "$CF_URL" ] && break
+              done
+              [ -n "$CF_URL" ] && { echo "cloudflared ok on attempt $a: $CF_URL"; break; }
+              kill $CFPID 2>/dev/null || true
+              echo "cloudflared attempt $a failed: $(grep -oE 'status [0-9]+|error[^\"]*' /tmp/cf.log | tail -1)"
+              sleep 15
+            done
 
             nohup ssh $SSHOPTS -R 80:localhost:8080 nokey@localhost.run > /tmp/t1.log 2>&1 &
             nohup ssh $SSHOPTS -R 80:localhost:8080 serveo.net > /tmp/t2.log 2>&1 &
-            nohup ssh $SSHOPTS -p 443 -R0:localhost:8080 a.pinggy.io > /tmp/t3.log 2>&1 &
 
-            # 缁欎笁涓毀閬?60 绉掗檰缁笂鎶ュ煙鍚?            HOSTS=""
-            for i in $(seq 1 30); do
+            HOSTS=""
+            for i in $(seq 1 25); do
               sleep 2
-              HOSTS=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|a\.pinggy\.link|pinggy\.link)' /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null \
-                      | sed 's|https://||' | sort -u | tr '\n' ' ')
+              HOSTS=$(grep -ohE 'https://[a-zA-Z0-9._-]+\.(lhr\.life|serveo\.net|trycloudflare\.com)' /tmp/t1.log /tmp/t2.log /tmp/cf.log 2>/dev/null \
+                      | grep -v 'console\.serveo' | sed 's|https://||' | sort -u | tr '\n' ' ')
               [ -n "$HOSTS" ] && break
             done
 
             if [ -z "$HOSTS" ]; then
-              echo "no tunnel this round:"; tail -n 5 /tmp/t1.log /tmp/t2.log /tmp/t3.log 2>/dev/null || true
+              echo "no tunnel this round:"; tail -n 5 /tmp/t1.log /tmp/t2.log /tmp/cf.log 2>/dev/null || true
               sleep 20; continue
             fi
 
@@ -86,7 +104,7 @@ jobs:
 
             for k in $(seq 1 90); do
               sleep 20
-              if ! pgrep -f 'ssh .*(localhost\.run|serveo\.net|pinggy\.io)' >/dev/null; then
+              if ! pgrep -f 'ssh .*(localhost\.run|serveo\.net)|cloudflared tunnel' >/dev/null; then
                 echo "all tunnels died, reopening"; break
               fi
               if [ "$(date +%s)" -ge "$DEADLINE" ]; then break; fi
