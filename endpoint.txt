@@ -1,1 +1,2 @@
-vless://adf2c270-051d-4a4c-b758-89a3c4f562f9@6a30bf85078f65.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6a30bf85078f65.app.lhr.life&path=%2F&sni=6a30bf85078f65.app.lhr.life&fp=chrome#US-Actions
+vless://fd38d513-413b-4b1e-be50-b0ae1fc8d3eb@4eef523ffd1449.app.lhr.life:443?encryption=none&security=tls&type=ws&host=4eef523ffd1449.app.lhr.life&path=%2F&sni=4eef523ffd1449.app.lhr.life&fp=chrome#US-4eef523f
+vless://fd38d513-413b-4b1e-be50-b0ae1fc8d3eb@console.serveo.net:443?encryption=none&security=tls&type=ws&host=console.serveo.net&path=%2F&sni=console.serveo.net&fp=chrome#US-console.
