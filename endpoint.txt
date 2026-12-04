@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@76b3e6b2f23498.app.lhr.life:443?encryption=none&security=tls&type=ws&host=76b3e6b2f23498.app.lhr.life&path=%2F&sni=76b3e6b2f23498.app.lhr.life&fp=chrome#US-76b3e6b2
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@ratio-character-elderly-hudson.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=ratio-character-elderly-hudson.trycloudflare.com&path=%2F&sni=ratio-character-elderly-hudson.trycloudflare.com&fp=chrome#US-ratio-ch
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@6338bb565f11f2.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6338bb565f11f2.app.lhr.life&path=%2F&sni=6338bb565f11f2.app.lhr.life&fp=chrome#US-6338bb56
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@refine-while-condos-nerve.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=refine-while-condos-nerve.trycloudflare.com&path=%2F&sni=refine-while-condos-nerve.trycloudflare.com&fp=chrome#US-refine-w
