@@ -1,2 +1,2 @@
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@94508db0787703.app.lhr.life:443?encryption=none&security=tls&type=ws&host=94508db0787703.app.lhr.life&path=%2F&sni=94508db0787703.app.lhr.life&fp=chrome#US-94508db0
-vless://261f4024-6809-483d-8cad-e26c4dd45d9e@calgary-bulk-incorporated-potato.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=calgary-bulk-incorporated-potato.trycloudflare.com&path=%2F&sni=calgary-bulk-incorporated-potato.trycloudflare.com&fp=chrome#US-calgary-
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@76b3e6b2f23498.app.lhr.life:443?encryption=none&security=tls&type=ws&host=76b3e6b2f23498.app.lhr.life&path=%2F&sni=76b3e6b2f23498.app.lhr.life&fp=chrome#US-76b3e6b2
+vless://261f4024-6809-483d-8cad-e26c4dd45d9e@ratio-character-elderly-hudson.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=ratio-character-elderly-hudson.trycloudflare.com&path=%2F&sni=ratio-character-elderly-hudson.trycloudflare.com&fp=chrome#US-ratio-ch
