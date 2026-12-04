@@ -1,0 +1,27 @@
+name: probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: egress and site reachability
+        run: |
+          echo "=== runner egress ==="
+          curl -s --max-time 15 https://ipinfo.io/json || true
+          echo
+          echo "=== direct sites from runner ==="
+          for u in https://x.com https://api.x.com/2/tweets https://twitter.com https://example.com https://www.google.com/generate_204 https://abs.twimg.com/1/tweaks/stable/tweaks.json; do
+            printf '%-46s ' "$u"
+            curl -s -o /dev/null -w 'code=%{http_code} dns=%{time_namelookup} conn=%{time_connect} tls=%{time_appconnect} total=%{time_total}\n' --max-time 25 "$u" || echo "FAILED"
+          done
+          echo
+          echo "=== tunnel services reachable from runner ==="
+          for h in localhost.run serveo.net a.pinggy.io; do
+            printf '%-16s ' "$h"
+            timeout 8 bash -c "cat < /dev/null > /dev/tcp/$h/22" 2>/dev/null && echo "tcp22 ok" || echo "tcp22 blocked"
+          done
+          printf '%-16s ' "pinggy:443"
+          timeout 8 bash -c "cat < /dev/null > /dev/tcp/a.pinggy.io/443" 2>/dev/null && echo "tcp443 ok" || echo "tcp443 blocked"
