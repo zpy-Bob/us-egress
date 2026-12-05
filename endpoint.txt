@@ -1,2 +1,2 @@
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@9e88a07a1e27db.app.lhr.life:443?encryption=none&security=tls&type=ws&host=9e88a07a1e27db.app.lhr.life&path=%2F&sni=9e88a07a1e27db.app.lhr.life&fp=chrome#US-9e88a07a
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@dist-bye-comedy-startup.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=dist-bye-comedy-startup.trycloudflare.com&path=%2F&sni=dist-bye-comedy-startup.trycloudflare.com&fp=chrome#US-dist-bye
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@02afb0dfde9415.app.lhr.life:443?encryption=none&security=tls&type=ws&host=02afb0dfde9415.app.lhr.life&path=%2F&sni=02afb0dfde9415.app.lhr.life&fp=chrome#US-02afb0df
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@jackets-railroad-situations-alpha.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=jackets-railroad-situations-alpha.trycloudflare.com&path=%2F&sni=jackets-railroad-situations-alpha.trycloudflare.com&fp=chrome#US-jackets-
