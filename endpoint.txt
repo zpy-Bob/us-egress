@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@89bdd29235ed52.app.lhr.life:443?encryption=none&security=tls&type=ws&host=89bdd29235ed52.app.lhr.life&path=%2F&sni=89bdd29235ed52.app.lhr.life&fp=chrome#US-89bdd292
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@managing-rely-pdf-found.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=managing-rely-pdf-found.trycloudflare.com&path=%2F&sni=managing-rely-pdf-found.trycloudflare.com&fp=chrome#US-managing
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@742a2af13708f2.app.lhr.life:443?encryption=none&security=tls&type=ws&host=742a2af13708f2.app.lhr.life&path=%2F&sni=742a2af13708f2.app.lhr.life&fp=chrome#US-742a2af1
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@take-chemistry-rights-intervals.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=take-chemistry-rights-intervals.trycloudflare.com&path=%2F&sni=take-chemistry-rights-intervals.trycloudflare.com&fp=chrome#US-take-che
