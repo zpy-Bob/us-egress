@@ -1,2 +1,2 @@
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@27653600c4efbc.app.lhr.life:443?encryption=none&security=tls&type=ws&host=27653600c4efbc.app.lhr.life&path=%2F&sni=27653600c4efbc.app.lhr.life&fp=chrome#US-27653600
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@none-filed-jam-promoted.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=none-filed-jam-promoted.trycloudflare.com&path=%2F&sni=none-filed-jam-promoted.trycloudflare.com&fp=chrome#US-none-fil
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@cbe95473ccf093.app.lhr.life:443?encryption=none&security=tls&type=ws&host=cbe95473ccf093.app.lhr.life&path=%2F&sni=cbe95473ccf093.app.lhr.life&fp=chrome#US-cbe95473
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@honolulu-keyboards-player-demo.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=honolulu-keyboards-player-demo.trycloudflare.com&path=%2F&sni=honolulu-keyboards-player-demo.trycloudflare.com&fp=chrome#US-honolulu
