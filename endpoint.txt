@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@ca5db64bd57d0a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=ca5db64bd57d0a.app.lhr.life&path=%2F&sni=ca5db64bd57d0a.app.lhr.life&fp=chrome#US-ca5db64b
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@ultimate-january-demonstrates-vegetable.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=ultimate-january-demonstrates-vegetable.trycloudflare.com&path=%2F&sni=ultimate-january-demonstrates-vegetable.trycloudflare.com&fp=chrome#US-ultimate
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@89bdd29235ed52.app.lhr.life:443?encryption=none&security=tls&type=ws&host=89bdd29235ed52.app.lhr.life&path=%2F&sni=89bdd29235ed52.app.lhr.life&fp=chrome#US-89bdd292
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@managing-rely-pdf-found.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=managing-rely-pdf-found.trycloudflare.com&path=%2F&sni=managing-rely-pdf-found.trycloudflare.com&fp=chrome#US-managing
