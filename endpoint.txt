@@ -1,2 +1,2 @@
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@cc2a86126166bf.app.lhr.life:443?encryption=none&security=tls&type=ws&host=cc2a86126166bf.app.lhr.life&path=%2F&sni=cc2a86126166bf.app.lhr.life&fp=chrome#US-cc2a8612
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@remembered-rewards-charge-fast.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=remembered-rewards-charge-fast.trycloudflare.com&path=%2F&sni=remembered-rewards-charge-fast.trycloudflare.com&fp=chrome#US-remember
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@d82eb8f325bdc4.app.lhr.life:443?encryption=none&security=tls&type=ws&host=d82eb8f325bdc4.app.lhr.life&path=%2F&sni=d82eb8f325bdc4.app.lhr.life&fp=chrome#US-d82eb8f3
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@usually-sci-aye-america.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=usually-sci-aye-america.trycloudflare.com&path=%2F&sni=usually-sci-aye-america.trycloudflare.com&fp=chrome#US-usually-
