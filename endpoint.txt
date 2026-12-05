@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@ad4f03c3cf5292.app.lhr.life:443?encryption=none&security=tls&type=ws&host=ad4f03c3cf5292.app.lhr.life&path=%2F&sni=ad4f03c3cf5292.app.lhr.life&fp=chrome#US-ad4f03c3
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@finest-fares-consumer-proteins.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=finest-fares-consumer-proteins.trycloudflare.com&path=%2F&sni=finest-fares-consumer-proteins.trycloudflare.com&fp=chrome#US-finest-f
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@2c1c34465bc025.app.lhr.life:443?encryption=none&security=tls&type=ws&host=2c1c34465bc025.app.lhr.life&path=%2F&sni=2c1c34465bc025.app.lhr.life&fp=chrome#US-2c1c3446
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@biological-storage-whilst-salem.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=biological-storage-whilst-salem.trycloudflare.com&path=%2F&sni=biological-storage-whilst-salem.trycloudflare.com&fp=chrome#US-biologic
