@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@c5e1de34a55ff1.app.lhr.life:443?encryption=none&security=tls&type=ws&host=c5e1de34a55ff1.app.lhr.life&path=%2F&sni=c5e1de34a55ff1.app.lhr.life&fp=chrome#US-c5e1de34
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@veteran-pregnancy-array-licence.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=veteran-pregnancy-array-licence.trycloudflare.com&path=%2F&sni=veteran-pregnancy-array-licence.trycloudflare.com&fp=chrome#US-veteran-
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@bde421a57308ed.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bde421a57308ed.app.lhr.life&path=%2F&sni=bde421a57308ed.app.lhr.life&fp=chrome#US-bde421a5
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@duration-afternoon-farm-alice.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=duration-afternoon-farm-alice.trycloudflare.com&path=%2F&sni=duration-afternoon-farm-alice.trycloudflare.com&fp=chrome#US-duration
