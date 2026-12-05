@@ -1,2 +1,2 @@
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@bb764f96d5de9a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bb764f96d5de9a.app.lhr.life&path=%2F&sni=bb764f96d5de9a.app.lhr.life&fp=chrome#US-bb764f96
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@beatles-tropical-lectures-adjust.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=beatles-tropical-lectures-adjust.trycloudflare.com&path=%2F&sni=beatles-tropical-lectures-adjust.trycloudflare.com&fp=chrome#US-beatles-
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@bb33ca640e1b8a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bb33ca640e1b8a.app.lhr.life&path=%2F&sni=bb33ca640e1b8a.app.lhr.life&fp=chrome#US-bb33ca64
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@poster-available-comes-varying.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=poster-available-comes-varying.trycloudflare.com&path=%2F&sni=poster-available-comes-varying.trycloudflare.com&fp=chrome#US-poster-a
