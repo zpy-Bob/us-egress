@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@742a2af13708f2.app.lhr.life:443?encryption=none&security=tls&type=ws&host=742a2af13708f2.app.lhr.life&path=%2F&sni=742a2af13708f2.app.lhr.life&fp=chrome#US-742a2af1
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@take-chemistry-rights-intervals.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=take-chemistry-rights-intervals.trycloudflare.com&path=%2F&sni=take-chemistry-rights-intervals.trycloudflare.com&fp=chrome#US-take-che
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@65f96fe7106346.app.lhr.life:443?encryption=none&security=tls&type=ws&host=65f96fe7106346.app.lhr.life&path=%2F&sni=65f96fe7106346.app.lhr.life&fp=chrome#US-65f96fe7
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@range-money-constitutional-though.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=range-money-constitutional-though.trycloudflare.com&path=%2F&sni=range-money-constitutional-though.trycloudflare.com&fp=chrome#US-range-mo
