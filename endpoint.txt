@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@bde421a57308ed.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bde421a57308ed.app.lhr.life&path=%2F&sni=bde421a57308ed.app.lhr.life&fp=chrome#US-bde421a5
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@duration-afternoon-farm-alice.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=duration-afternoon-farm-alice.trycloudflare.com&path=%2F&sni=duration-afternoon-farm-alice.trycloudflare.com&fp=chrome#US-duration
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@e3bd12d01a71a2.app.lhr.life:443?encryption=none&security=tls&type=ws&host=e3bd12d01a71a2.app.lhr.life&path=%2F&sni=e3bd12d01a71a2.app.lhr.life&fp=chrome#US-e3bd12d0
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@steam-frost-cord-selecting.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=steam-frost-cord-selecting.trycloudflare.com&path=%2F&sni=steam-frost-cord-selecting.trycloudflare.com&fp=chrome#US-steam-fr
