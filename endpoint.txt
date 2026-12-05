@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@e3bd12d01a71a2.app.lhr.life:443?encryption=none&security=tls&type=ws&host=e3bd12d01a71a2.app.lhr.life&path=%2F&sni=e3bd12d01a71a2.app.lhr.life&fp=chrome#US-e3bd12d0
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@steam-frost-cord-selecting.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=steam-frost-cord-selecting.trycloudflare.com&path=%2F&sni=steam-frost-cord-selecting.trycloudflare.com&fp=chrome#US-steam-fr
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@784480f94e6f91.app.lhr.life:443?encryption=none&security=tls&type=ws&host=784480f94e6f91.app.lhr.life&path=%2F&sni=784480f94e6f91.app.lhr.life&fp=chrome#US-784480f9
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@cliff-individual-upper-oldest.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=cliff-individual-upper-oldest.trycloudflare.com&path=%2F&sni=cliff-individual-upper-oldest.trycloudflare.com&fp=chrome#US-cliff-in
