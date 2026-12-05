@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@dee7b51e56dee0.app.lhr.life:443?encryption=none&security=tls&type=ws&host=dee7b51e56dee0.app.lhr.life&path=%2F&sni=dee7b51e56dee0.app.lhr.life&fp=chrome#US-dee7b51e
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@engineer-into-wives-week.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=engineer-into-wives-week.trycloudflare.com&path=%2F&sni=engineer-into-wives-week.trycloudflare.com&fp=chrome#US-engineer
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@22ba5556f3dd78.app.lhr.life:443?encryption=none&security=tls&type=ws&host=22ba5556f3dd78.app.lhr.life&path=%2F&sni=22ba5556f3dd78.app.lhr.life&fp=chrome#US-22ba5556
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@means-bizarre-item-awesome.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=means-bizarre-item-awesome.trycloudflare.com&path=%2F&sni=means-bizarre-item-awesome.trycloudflare.com&fp=chrome#US-means-bi
