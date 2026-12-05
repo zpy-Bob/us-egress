@@ -1,2 +1,2 @@
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@2417f9bf7d62da.app.lhr.life:443?encryption=none&security=tls&type=ws&host=2417f9bf7d62da.app.lhr.life&path=%2F&sni=2417f9bf7d62da.app.lhr.life&fp=chrome#US-2417f9bf
-vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@pas-upload-counts-owned.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=pas-upload-counts-owned.trycloudflare.com&path=%2F&sni=pas-upload-counts-owned.trycloudflare.com&fp=chrome#US-pas-uplo
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@402a8b9b6b518c.app.lhr.life:443?encryption=none&security=tls&type=ws&host=402a8b9b6b518c.app.lhr.life&path=%2F&sni=402a8b9b6b518c.app.lhr.life&fp=chrome#US-402a8b9b
+vless://fcc905c6-2ab4-40fd-a228-91be27db7fcc@memorial-repairs-broadway-dosage.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=memorial-repairs-broadway-dosage.trycloudflare.com&path=%2F&sni=memorial-repairs-broadway-dosage.trycloudflare.com&fp=chrome#US-memorial
