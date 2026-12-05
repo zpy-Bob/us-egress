@@ -1,2 +1,2 @@
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@22ba5556f3dd78.app.lhr.life:443?encryption=none&security=tls&type=ws&host=22ba5556f3dd78.app.lhr.life&path=%2F&sni=22ba5556f3dd78.app.lhr.life&fp=chrome#US-22ba5556
-vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@means-bizarre-item-awesome.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=means-bizarre-item-awesome.trycloudflare.com&path=%2F&sni=means-bizarre-item-awesome.trycloudflare.com&fp=chrome#US-means-bi
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@ad4f03c3cf5292.app.lhr.life:443?encryption=none&security=tls&type=ws&host=ad4f03c3cf5292.app.lhr.life&path=%2F&sni=ad4f03c3cf5292.app.lhr.life&fp=chrome#US-ad4f03c3
+vless://aa5e3b85-c37a-4af2-8e47-7d323fd8602b@finest-fares-consumer-proteins.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=finest-fares-consumer-proteins.trycloudflare.com&path=%2F&sni=finest-fares-consumer-proteins.trycloudflare.com&fp=chrome#US-finest-f
