@@ -1,2 +1,2 @@
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@17ad5a69558ed6.app.lhr.life:443?encryption=none&security=tls&type=ws&host=17ad5a69558ed6.app.lhr.life&path=%2F&sni=17ad5a69558ed6.app.lhr.life&fp=chrome#US-17ad5a69
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@disposition-wrote-wax-santa.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=disposition-wrote-wax-santa.trycloudflare.com&path=%2F&sni=disposition-wrote-wax-santa.trycloudflare.com&fp=chrome#US-disposit
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@bf005378ae9a83.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bf005378ae9a83.app.lhr.life&path=%2F&sni=bf005378ae9a83.app.lhr.life&fp=chrome#US-bf005378
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@depending-adsl-councils-thickness.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=depending-adsl-councils-thickness.trycloudflare.com&path=%2F&sni=depending-adsl-councils-thickness.trycloudflare.com&fp=chrome#US-dependin
