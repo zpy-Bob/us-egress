@@ -1,2 +1,2 @@
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@cb15d7ad542bcf.app.lhr.life:443?encryption=none&security=tls&type=ws&host=cb15d7ad542bcf.app.lhr.life&path=%2F&sni=cb15d7ad542bcf.app.lhr.life&fp=chrome#US-cb15d7ad
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@continent-abilities-dating-max.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=continent-abilities-dating-max.trycloudflare.com&path=%2F&sni=continent-abilities-dating-max.trycloudflare.com&fp=chrome#US-continen
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@17ad5a69558ed6.app.lhr.life:443?encryption=none&security=tls&type=ws&host=17ad5a69558ed6.app.lhr.life&path=%2F&sni=17ad5a69558ed6.app.lhr.life&fp=chrome#US-17ad5a69
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@disposition-wrote-wax-santa.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=disposition-wrote-wax-santa.trycloudflare.com&path=%2F&sni=disposition-wrote-wax-santa.trycloudflare.com&fp=chrome#US-disposit
