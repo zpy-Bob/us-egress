@@ -1,2 +1,2 @@
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@b5b0b0a43fdb6a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=b5b0b0a43fdb6a.app.lhr.life&path=%2F&sni=b5b0b0a43fdb6a.app.lhr.life&fp=chrome#US-b5b0b0a4
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@board-influence-voting-recommend.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=board-influence-voting-recommend.trycloudflare.com&path=%2F&sni=board-influence-voting-recommend.trycloudflare.com&fp=chrome#US-board-in
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@4da46c87e46d0f.app.lhr.life:443?encryption=none&security=tls&type=ws&host=4da46c87e46d0f.app.lhr.life&path=%2F&sni=4da46c87e46d0f.app.lhr.life&fp=chrome#US-4da46c87
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@deserve-redeem-sellers-soc.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=deserve-redeem-sellers-soc.trycloudflare.com&path=%2F&sni=deserve-redeem-sellers-soc.trycloudflare.com&fp=chrome#US-deserve-
