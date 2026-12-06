@@ -1,2 +1,2 @@
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@20fdeaa64c3a9c.app.lhr.life:443?encryption=none&security=tls&type=ws&host=20fdeaa64c3a9c.app.lhr.life&path=%2F&sni=20fdeaa64c3a9c.app.lhr.life&fp=chrome#US-20fdeaa6
-vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@boat-precise-encouraging-golden.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=boat-precise-encouraging-golden.trycloudflare.com&path=%2F&sni=boat-precise-encouraging-golden.trycloudflare.com&fp=chrome#US-boat-pre
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@0c83098ac98d30.app.lhr.life:443?encryption=none&security=tls&type=ws&host=0c83098ac98d30.app.lhr.life&path=%2F&sni=0c83098ac98d30.app.lhr.life&fp=chrome#US-0c83098a
+vless://a8ea75da-bead-44e4-85a3-12c95f7ecd9e@rob-tell-since-iowa.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=rob-tell-since-iowa.trycloudflare.com&path=%2F&sni=rob-tell-since-iowa.trycloudflare.com&fp=chrome#US-rob-tell
