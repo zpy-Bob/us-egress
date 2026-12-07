@@ -1,2 +1,2 @@
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@7562c1dff504e4.app.lhr.life:443?encryption=none&security=tls&type=ws&host=7562c1dff504e4.app.lhr.life&path=%2F&sni=7562c1dff504e4.app.lhr.life&fp=chrome#US-7562c1df
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@manner-appointment-ascii-introduce.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=manner-appointment-ascii-introduce.trycloudflare.com&path=%2F&sni=manner-appointment-ascii-introduce.trycloudflare.com&fp=chrome#US-manner-a
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@b8f621cff297c9.app.lhr.life:443?encryption=none&security=tls&type=ws&host=b8f621cff297c9.app.lhr.life&path=%2F&sni=b8f621cff297c9.app.lhr.life&fp=chrome#US-b8f621cf
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@therapy-klein-told-joan.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=therapy-klein-told-joan.trycloudflare.com&path=%2F&sni=therapy-klein-told-joan.trycloudflare.com&fp=chrome#US-therapy-
