@@ -1,2 +1,2 @@
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@866a6418772754.app.lhr.life:443?encryption=none&security=tls&type=ws&host=866a6418772754.app.lhr.life&path=%2F&sni=866a6418772754.app.lhr.life&fp=chrome#US-866a6418
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@fridge-none-undertake-atomic.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=fridge-none-undertake-atomic.trycloudflare.com&path=%2F&sni=fridge-none-undertake-atomic.trycloudflare.com&fp=chrome#US-fridge-n
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@941ef74e5e4309.app.lhr.life:443?encryption=none&security=tls&type=ws&host=941ef74e5e4309.app.lhr.life&path=%2F&sni=941ef74e5e4309.app.lhr.life&fp=chrome#US-941ef74e
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@meant-acc-trained-contract.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=meant-acc-trained-contract.trycloudflare.com&path=%2F&sni=meant-acc-trained-contract.trycloudflare.com&fp=chrome#US-meant-ac
