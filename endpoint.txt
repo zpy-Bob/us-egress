@@ -1,2 +1,2 @@
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@c8cd00ebafea65.app.lhr.life:443?encryption=none&security=tls&type=ws&host=c8cd00ebafea65.app.lhr.life&path=%2F&sni=c8cd00ebafea65.app.lhr.life&fp=chrome#US-c8cd00eb
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@premiere-thereafter-shipped-com.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=premiere-thereafter-shipped-com.trycloudflare.com&path=%2F&sni=premiere-thereafter-shipped-com.trycloudflare.com&fp=chrome#US-premiere
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@6d5f4792201456.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6d5f4792201456.app.lhr.life&path=%2F&sni=6d5f4792201456.app.lhr.life&fp=chrome#US-6d5f4792
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@radical-aggregate-trailers-comics.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=radical-aggregate-trailers-comics.trycloudflare.com&path=%2F&sni=radical-aggregate-trailers-comics.trycloudflare.com&fp=chrome#US-radical-
