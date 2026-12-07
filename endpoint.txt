@@ -1,2 +1,2 @@
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@bits-game-nowhere-defendant.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=bits-game-nowhere-defendant.trycloudflare.com&path=%2F&sni=bits-game-nowhere-defendant.trycloudflare.com&fp=chrome#US-bits-gam
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@d7b375f2b2fa41.app.lhr.life:443?encryption=none&security=tls&type=ws&host=d7b375f2b2fa41.app.lhr.life&path=%2F&sni=d7b375f2b2fa41.app.lhr.life&fp=chrome#US-d7b375f2
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@c8cd00ebafea65.app.lhr.life:443?encryption=none&security=tls&type=ws&host=c8cd00ebafea65.app.lhr.life&path=%2F&sni=c8cd00ebafea65.app.lhr.life&fp=chrome#US-c8cd00eb
+vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@premiere-thereafter-shipped-com.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=premiere-thereafter-shipped-com.trycloudflare.com&path=%2F&sni=premiere-thereafter-shipped-com.trycloudflare.com&fp=chrome#US-premiere
