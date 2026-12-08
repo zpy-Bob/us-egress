@@ -1,2 +1,2 @@
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@b8f621cff297c9.app.lhr.life:443?encryption=none&security=tls&type=ws&host=b8f621cff297c9.app.lhr.life&path=%2F&sni=b8f621cff297c9.app.lhr.life&fp=chrome#US-b8f621cf
-vless://fdd50ee4-c9bd-4c91-a3b7-10204fe7efd9@therapy-klein-told-joan.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=therapy-klein-told-joan.trycloudflare.com&path=%2F&sni=therapy-klein-told-joan.trycloudflare.com&fp=chrome#US-therapy-
+vless://38af289c-6d01-417c-a7f9-583e32975de8@97b415bf6093a4.app.lhr.life:443?encryption=none&security=tls&type=ws&host=97b415bf6093a4.app.lhr.life&path=%2F&sni=97b415bf6093a4.app.lhr.life&fp=chrome#US-97b415bf
+vless://38af289c-6d01-417c-a7f9-583e32975de8@vatican-explained-hawk-appearance.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=vatican-explained-hawk-appearance.trycloudflare.com&path=%2F&sni=vatican-explained-hawk-appearance.trycloudflare.com&fp=chrome#US-vatican-
