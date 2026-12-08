@@ -1,2 +1,2 @@
-vless://38af289c-6d01-417c-a7f9-583e32975de8@a9e2518f928c3c.app.lhr.life:443?encryption=none&security=tls&type=ws&host=a9e2518f928c3c.app.lhr.life&path=%2F&sni=a9e2518f928c3c.app.lhr.life&fp=chrome#US-a9e2518f
-vless://38af289c-6d01-417c-a7f9-583e32975de8@reporters-richmond-prospects-providers.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=reporters-richmond-prospects-providers.trycloudflare.com&path=%2F&sni=reporters-richmond-prospects-providers.trycloudflare.com&fp=chrome#US-reporter
+vless://38af289c-6d01-417c-a7f9-583e32975de8@4f99f94a3a86bd.app.lhr.life:443?encryption=none&security=tls&type=ws&host=4f99f94a3a86bd.app.lhr.life&path=%2F&sni=4f99f94a3a86bd.app.lhr.life&fp=chrome#US-4f99f94a
+vless://38af289c-6d01-417c-a7f9-583e32975de8@shed-soon-pipe-optimum.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=shed-soon-pipe-optimum.trycloudflare.com&path=%2F&sni=shed-soon-pipe-optimum.trycloudflare.com&fp=chrome#US-shed-soo
