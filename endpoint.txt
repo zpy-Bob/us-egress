@@ -1,2 +1,2 @@
-vless://38af289c-6d01-417c-a7f9-583e32975de8@97b415bf6093a4.app.lhr.life:443?encryption=none&security=tls&type=ws&host=97b415bf6093a4.app.lhr.life&path=%2F&sni=97b415bf6093a4.app.lhr.life&fp=chrome#US-97b415bf
-vless://38af289c-6d01-417c-a7f9-583e32975de8@vatican-explained-hawk-appearance.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=vatican-explained-hawk-appearance.trycloudflare.com&path=%2F&sni=vatican-explained-hawk-appearance.trycloudflare.com&fp=chrome#US-vatican-
+vless://38af289c-6d01-417c-a7f9-583e32975de8@fac3b517b832ec.app.lhr.life:443?encryption=none&security=tls&type=ws&host=fac3b517b832ec.app.lhr.life&path=%2F&sni=fac3b517b832ec.app.lhr.life&fp=chrome#US-fac3b517
+vless://38af289c-6d01-417c-a7f9-583e32975de8@fuji-utc-outcomes-ferry.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=fuji-utc-outcomes-ferry.trycloudflare.com&path=%2F&sni=fuji-utc-outcomes-ferry.trycloudflare.com&fp=chrome#US-fuji-utc
