@@ -1,2 +1,2 @@
-vless://38af289c-6d01-417c-a7f9-583e32975de8@cdb77dd1c5d136.app.lhr.life:443?encryption=none&security=tls&type=ws&host=cdb77dd1c5d136.app.lhr.life&path=%2F&sni=cdb77dd1c5d136.app.lhr.life&fp=chrome#US-cdb77dd1
-vless://38af289c-6d01-417c-a7f9-583e32975de8@protected-exact-favour-peoples.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=protected-exact-favour-peoples.trycloudflare.com&path=%2F&sni=protected-exact-favour-peoples.trycloudflare.com&fp=chrome#US-protecte
+vless://38af289c-6d01-417c-a7f9-583e32975de8@76e1026f9bdf69.app.lhr.life:443?encryption=none&security=tls&type=ws&host=76e1026f9bdf69.app.lhr.life&path=%2F&sni=76e1026f9bdf69.app.lhr.life&fp=chrome#US-76e1026f
+vless://38af289c-6d01-417c-a7f9-583e32975de8@thu-ipod-analyst-projection.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=thu-ipod-analyst-projection.trycloudflare.com&path=%2F&sni=thu-ipod-analyst-projection.trycloudflare.com&fp=chrome#US-thu-ipod
