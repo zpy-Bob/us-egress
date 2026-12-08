@@ -1,2 +1,2 @@
-vless://38af289c-6d01-417c-a7f9-583e32975de8@5a00309cf7c24f.app.lhr.life:443?encryption=none&security=tls&type=ws&host=5a00309cf7c24f.app.lhr.life&path=%2F&sni=5a00309cf7c24f.app.lhr.life&fp=chrome#US-5a00309c
-vless://38af289c-6d01-417c-a7f9-583e32975de8@inserted-usually-single-cap.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=inserted-usually-single-cap.trycloudflare.com&path=%2F&sni=inserted-usually-single-cap.trycloudflare.com&fp=chrome#US-inserted
+vless://38af289c-6d01-417c-a7f9-583e32975de8@4e8899fc95e22a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=4e8899fc95e22a.app.lhr.life&path=%2F&sni=4e8899fc95e22a.app.lhr.life&fp=chrome#US-4e8899fc
+vless://38af289c-6d01-417c-a7f9-583e32975de8@impossible-consistency-pays-blocked.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=impossible-consistency-pays-blocked.trycloudflare.com&path=%2F&sni=impossible-consistency-pays-blocked.trycloudflare.com&fp=chrome#US-impossib
