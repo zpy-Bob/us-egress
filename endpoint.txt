@@ -1,2 +1,2 @@
-vless://38af289c-6d01-417c-a7f9-583e32975de8@0a2111b67436bf.app.lhr.life:443?encryption=none&security=tls&type=ws&host=0a2111b67436bf.app.lhr.life&path=%2F&sni=0a2111b67436bf.app.lhr.life&fp=chrome#US-0a2111b6
-vless://38af289c-6d01-417c-a7f9-583e32975de8@gourmet-live-cursor-orders.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=gourmet-live-cursor-orders.trycloudflare.com&path=%2F&sni=gourmet-live-cursor-orders.trycloudflare.com&fp=chrome#US-gourmet-
+vless://38af289c-6d01-417c-a7f9-583e32975de8@75a66741ef24dd.app.lhr.life:443?encryption=none&security=tls&type=ws&host=75a66741ef24dd.app.lhr.life&path=%2F&sni=75a66741ef24dd.app.lhr.life&fp=chrome#US-75a66741
+vless://38af289c-6d01-417c-a7f9-583e32975de8@trackbacks-extras-physical-easier.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=trackbacks-extras-physical-easier.trycloudflare.com&path=%2F&sni=trackbacks-extras-physical-easier.trycloudflare.com&fp=chrome#US-trackbac
