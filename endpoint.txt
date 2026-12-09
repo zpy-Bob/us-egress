@@ -1,2 +1,2 @@
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@b0c7a9a2b4ed69.app.lhr.life:443?encryption=none&security=tls&type=ws&host=b0c7a9a2b4ed69.app.lhr.life&path=%2F&sni=b0c7a9a2b4ed69.app.lhr.life&fp=chrome#US-b0c7a9a2
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@teeth-passing-stick-modelling.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=teeth-passing-stick-modelling.trycloudflare.com&path=%2F&sni=teeth-passing-stick-modelling.trycloudflare.com&fp=chrome#US-teeth-pa
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@6ec5d62758705e.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6ec5d62758705e.app.lhr.life&path=%2F&sni=6ec5d62758705e.app.lhr.life&fp=chrome#US-6ec5d627
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@founder-toolbox-monkey-appreciate.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=founder-toolbox-monkey-appreciate.trycloudflare.com&path=%2F&sni=founder-toolbox-monkey-appreciate.trycloudflare.com&fp=chrome#US-founder-
