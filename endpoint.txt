@@ -1,2 +1,2 @@
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@1fca1fb3f9023c.app.lhr.life:443?encryption=none&security=tls&type=ws&host=1fca1fb3f9023c.app.lhr.life&path=%2F&sni=1fca1fb3f9023c.app.lhr.life&fp=chrome#US-1fca1fb3
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@luther-camp-watch-watts.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=luther-camp-watch-watts.trycloudflare.com&path=%2F&sni=luther-camp-watch-watts.trycloudflare.com&fp=chrome#US-luther-c
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@e0f1cb197e4589.app.lhr.life:443?encryption=none&security=tls&type=ws&host=e0f1cb197e4589.app.lhr.life&path=%2F&sni=e0f1cb197e4589.app.lhr.life&fp=chrome#US-e0f1cb19
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@normal-precious-hazards-strike.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=normal-precious-hazards-strike.trycloudflare.com&path=%2F&sni=normal-precious-hazards-strike.trycloudflare.com&fp=chrome#US-normal-p
