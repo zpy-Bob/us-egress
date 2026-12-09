@@ -1,2 +1,2 @@
-vless://38af289c-6d01-417c-a7f9-583e32975de8@76e1026f9bdf69.app.lhr.life:443?encryption=none&security=tls&type=ws&host=76e1026f9bdf69.app.lhr.life&path=%2F&sni=76e1026f9bdf69.app.lhr.life&fp=chrome#US-76e1026f
-vless://38af289c-6d01-417c-a7f9-583e32975de8@thu-ipod-analyst-projection.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=thu-ipod-analyst-projection.trycloudflare.com&path=%2F&sni=thu-ipod-analyst-projection.trycloudflare.com&fp=chrome#US-thu-ipod
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@c2542f7e15ea79.app.lhr.life:443?encryption=none&security=tls&type=ws&host=c2542f7e15ea79.app.lhr.life&path=%2F&sni=c2542f7e15ea79.app.lhr.life&fp=chrome#US-c2542f7e
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@pete-apparently-grocery-limiting.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=pete-apparently-grocery-limiting.trycloudflare.com&path=%2F&sni=pete-apparently-grocery-limiting.trycloudflare.com&fp=chrome#US-pete-app
