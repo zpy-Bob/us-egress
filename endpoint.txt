@@ -1,2 +1,2 @@
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@c2542f7e15ea79.app.lhr.life:443?encryption=none&security=tls&type=ws&host=c2542f7e15ea79.app.lhr.life&path=%2F&sni=c2542f7e15ea79.app.lhr.life&fp=chrome#US-c2542f7e
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@pete-apparently-grocery-limiting.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=pete-apparently-grocery-limiting.trycloudflare.com&path=%2F&sni=pete-apparently-grocery-limiting.trycloudflare.com&fp=chrome#US-pete-app
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@bf1927f3c671cb.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bf1927f3c671cb.app.lhr.life&path=%2F&sni=bf1927f3c671cb.app.lhr.life&fp=chrome#US-bf1927f3
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@pst-plants-translator-wooden.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=pst-plants-translator-wooden.trycloudflare.com&path=%2F&sni=pst-plants-translator-wooden.trycloudflare.com&fp=chrome#US-pst-plan
