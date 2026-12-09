@@ -1,2 +1,2 @@
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@bf1927f3c671cb.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bf1927f3c671cb.app.lhr.life&path=%2F&sni=bf1927f3c671cb.app.lhr.life&fp=chrome#US-bf1927f3
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@pst-plants-translator-wooden.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=pst-plants-translator-wooden.trycloudflare.com&path=%2F&sni=pst-plants-translator-wooden.trycloudflare.com&fp=chrome#US-pst-plan
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@534385c20ecfcd.app.lhr.life:443?encryption=none&security=tls&type=ws&host=534385c20ecfcd.app.lhr.life&path=%2F&sni=534385c20ecfcd.app.lhr.life&fp=chrome#US-534385c2
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@game-obligation-cons-forecast.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=game-obligation-cons-forecast.trycloudflare.com&path=%2F&sni=game-obligation-cons-forecast.trycloudflare.com&fp=chrome#US-game-obl
