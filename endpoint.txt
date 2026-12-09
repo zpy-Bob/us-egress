@@ -1,2 +1,2 @@
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@2b2a7784ad075b.app.lhr.life:443?encryption=none&security=tls&type=ws&host=2b2a7784ad075b.app.lhr.life&path=%2F&sni=2b2a7784ad075b.app.lhr.life&fp=chrome#US-2b2a7784
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@den-sold-messenger-phd.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=den-sold-messenger-phd.trycloudflare.com&path=%2F&sni=den-sold-messenger-phd.trycloudflare.com&fp=chrome#US-den-sold
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@90a64a6d41a797.app.lhr.life:443?encryption=none&security=tls&type=ws&host=90a64a6d41a797.app.lhr.life&path=%2F&sni=90a64a6d41a797.app.lhr.life&fp=chrome#US-90a64a6d
+vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@tag-blocks-paint-travelling.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=tag-blocks-paint-travelling.trycloudflare.com&path=%2F&sni=tag-blocks-paint-travelling.trycloudflare.com&fp=chrome#US-tag-bloc
