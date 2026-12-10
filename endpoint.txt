@@ -1,2 +1,2 @@
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@0adf921e63a664.app.lhr.life:443?encryption=none&security=tls&type=ws&host=0adf921e63a664.app.lhr.life&path=%2F&sni=0adf921e63a664.app.lhr.life&fp=chrome#US-0adf921e
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@westminster-roughly-regardless-major.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=westminster-roughly-regardless-major.trycloudflare.com&path=%2F&sni=westminster-roughly-regardless-major.trycloudflare.com&fp=chrome#US-westmins
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@7bb083a0a3fa82.app.lhr.life:443?encryption=none&security=tls&type=ws&host=7bb083a0a3fa82.app.lhr.life&path=%2F&sni=7bb083a0a3fa82.app.lhr.life&fp=chrome#US-7bb083a0
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@start-swim-vista-hobbies.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=start-swim-vista-hobbies.trycloudflare.com&path=%2F&sni=start-swim-vista-hobbies.trycloudflare.com&fp=chrome#US-start-sw
