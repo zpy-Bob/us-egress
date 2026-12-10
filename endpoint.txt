@@ -1,2 +1,2 @@
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@f882ff15747ddc.app.lhr.life:443?encryption=none&security=tls&type=ws&host=f882ff15747ddc.app.lhr.life&path=%2F&sni=f882ff15747ddc.app.lhr.life&fp=chrome#US-f882ff15
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@mean-farm-therefore-depot.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=mean-farm-therefore-depot.trycloudflare.com&path=%2F&sni=mean-farm-therefore-depot.trycloudflare.com&fp=chrome#US-mean-far
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@56ee6425abc96e.app.lhr.life:443?encryption=none&security=tls&type=ws&host=56ee6425abc96e.app.lhr.life&path=%2F&sni=56ee6425abc96e.app.lhr.life&fp=chrome#US-56ee6425
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@surfaces-branches-diagnosis-kenny.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=surfaces-branches-diagnosis-kenny.trycloudflare.com&path=%2F&sni=surfaces-branches-diagnosis-kenny.trycloudflare.com&fp=chrome#US-surfaces
