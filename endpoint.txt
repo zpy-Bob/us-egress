@@ -1,2 +1,2 @@
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@baf69de6be53ec.app.lhr.life:443?encryption=none&security=tls&type=ws&host=baf69de6be53ec.app.lhr.life&path=%2F&sni=baf69de6be53ec.app.lhr.life&fp=chrome#US-baf69de6
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@settled-content-arctic-proceeds.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=settled-content-arctic-proceeds.trycloudflare.com&path=%2F&sni=settled-content-arctic-proceeds.trycloudflare.com&fp=chrome#US-settled-
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@f2e73906658c9a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=f2e73906658c9a.app.lhr.life&path=%2F&sni=f2e73906658c9a.app.lhr.life&fp=chrome#US-f2e73906
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@handy-texture-colon-emails.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=handy-texture-colon-emails.trycloudflare.com&path=%2F&sni=handy-texture-colon-emails.trycloudflare.com&fp=chrome#US-handy-te
