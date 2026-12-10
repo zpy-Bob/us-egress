@@ -1,2 +1,2 @@
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@7bb083a0a3fa82.app.lhr.life:443?encryption=none&security=tls&type=ws&host=7bb083a0a3fa82.app.lhr.life&path=%2F&sni=7bb083a0a3fa82.app.lhr.life&fp=chrome#US-7bb083a0
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@start-swim-vista-hobbies.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=start-swim-vista-hobbies.trycloudflare.com&path=%2F&sni=start-swim-vista-hobbies.trycloudflare.com&fp=chrome#US-start-sw
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@baf69de6be53ec.app.lhr.life:443?encryption=none&security=tls&type=ws&host=baf69de6be53ec.app.lhr.life&path=%2F&sni=baf69de6be53ec.app.lhr.life&fp=chrome#US-baf69de6
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@settled-content-arctic-proceeds.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=settled-content-arctic-proceeds.trycloudflare.com&path=%2F&sni=settled-content-arctic-proceeds.trycloudflare.com&fp=chrome#US-settled-
