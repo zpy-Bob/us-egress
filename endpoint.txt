@@ -1,2 +1,2 @@
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@07950026264c15.app.lhr.life:443?encryption=none&security=tls&type=ws&host=07950026264c15.app.lhr.life&path=%2F&sni=07950026264c15.app.lhr.life&fp=chrome#US-07950026
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@paste-tray-sporting-moves.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=paste-tray-sporting-moves.trycloudflare.com&path=%2F&sni=paste-tray-sporting-moves.trycloudflare.com&fp=chrome#US-paste-tr
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@59d1c52c2ecea0.app.lhr.life:443?encryption=none&security=tls&type=ws&host=59d1c52c2ecea0.app.lhr.life&path=%2F&sni=59d1c52c2ecea0.app.lhr.life&fp=chrome#US-59d1c52c
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@recipes-collective-yorkshire-consisting.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=recipes-collective-yorkshire-consisting.trycloudflare.com&path=%2F&sni=recipes-collective-yorkshire-consisting.trycloudflare.com&fp=chrome#US-recipes-
