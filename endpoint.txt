@@ -1,2 +1,2 @@
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@59d1c52c2ecea0.app.lhr.life:443?encryption=none&security=tls&type=ws&host=59d1c52c2ecea0.app.lhr.life&path=%2F&sni=59d1c52c2ecea0.app.lhr.life&fp=chrome#US-59d1c52c
-vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@recipes-collective-yorkshire-consisting.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=recipes-collective-yorkshire-consisting.trycloudflare.com&path=%2F&sni=recipes-collective-yorkshire-consisting.trycloudflare.com&fp=chrome#US-recipes-
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@f882ff15747ddc.app.lhr.life:443?encryption=none&security=tls&type=ws&host=f882ff15747ddc.app.lhr.life&path=%2F&sni=f882ff15747ddc.app.lhr.life&fp=chrome#US-f882ff15
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@mean-farm-therefore-depot.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=mean-farm-therefore-depot.trycloudflare.com&path=%2F&sni=mean-farm-therefore-depot.trycloudflare.com&fp=chrome#US-mean-far
