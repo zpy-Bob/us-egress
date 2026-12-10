@@ -1,2 +1,2 @@
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@e0f1cb197e4589.app.lhr.life:443?encryption=none&security=tls&type=ws&host=e0f1cb197e4589.app.lhr.life&path=%2F&sni=e0f1cb197e4589.app.lhr.life&fp=chrome#US-e0f1cb19
-vless://90b51ef4-64fc-435e-b93a-9c2d4a686b87@normal-precious-hazards-strike.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=normal-precious-hazards-strike.trycloudflare.com&path=%2F&sni=normal-precious-hazards-strike.trycloudflare.com&fp=chrome#US-normal-p
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@727eba05acf6ad.app.lhr.life:443?encryption=none&security=tls&type=ws&host=727eba05acf6ad.app.lhr.life&path=%2F&sni=727eba05acf6ad.app.lhr.life&fp=chrome#US-727eba05
+vless://484f17ad-d7e7-4acd-a8ad-4cb063730c67@someone-fifty-mile-produced.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=someone-fifty-mile-produced.trycloudflare.com&path=%2F&sni=someone-fifty-mile-produced.trycloudflare.com&fp=chrome#US-someone-
