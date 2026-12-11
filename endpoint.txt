@@ -1,2 +1,2 @@
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@18825fb376d0d8.app.lhr.life:443?encryption=none&security=tls&type=ws&host=18825fb376d0d8.app.lhr.life&path=%2F&sni=18825fb376d0d8.app.lhr.life&fp=chrome#US-18825fb3
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@conservative-custody-fuel-edgar.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=conservative-custody-fuel-edgar.trycloudflare.com&path=%2F&sni=conservative-custody-fuel-edgar.trycloudflare.com&fp=chrome#US-conserva
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@82048829620f31.app.lhr.life:443?encryption=none&security=tls&type=ws&host=82048829620f31.app.lhr.life&path=%2F&sni=82048829620f31.app.lhr.life&fp=chrome#US-82048829
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@hosted-acquire-computing-chronic.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=hosted-acquire-computing-chronic.trycloudflare.com&path=%2F&sni=hosted-acquire-computing-chronic.trycloudflare.com&fp=chrome#US-hosted-a
