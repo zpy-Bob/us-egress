@@ -1,2 +1,2 @@
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@61bf0e8a6ab28a.app.lhr.life:443?encryption=none&security=tls&type=ws&host=61bf0e8a6ab28a.app.lhr.life&path=%2F&sni=61bf0e8a6ab28a.app.lhr.life&fp=chrome#US-61bf0e8a
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@funny-retrieval-geology-goes.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=funny-retrieval-geology-goes.trycloudflare.com&path=%2F&sni=funny-retrieval-geology-goes.trycloudflare.com&fp=chrome#US-funny-re
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@9f52e565a675a1.app.lhr.life:443?encryption=none&security=tls&type=ws&host=9f52e565a675a1.app.lhr.life&path=%2F&sni=9f52e565a675a1.app.lhr.life&fp=chrome#US-9f52e565
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@facts-latter-burton-must.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=facts-latter-burton-must.trycloudflare.com&path=%2F&sni=facts-latter-burton-must.trycloudflare.com&fp=chrome#US-facts-la
