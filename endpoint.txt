@@ -1,2 +1,2 @@
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@9f52e565a675a1.app.lhr.life:443?encryption=none&security=tls&type=ws&host=9f52e565a675a1.app.lhr.life&path=%2F&sni=9f52e565a675a1.app.lhr.life&fp=chrome#US-9f52e565
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@facts-latter-burton-must.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=facts-latter-burton-must.trycloudflare.com&path=%2F&sni=facts-latter-burton-must.trycloudflare.com&fp=chrome#US-facts-la
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@5afd0a62ccf708.app.lhr.life:443?encryption=none&security=tls&type=ws&host=5afd0a62ccf708.app.lhr.life&path=%2F&sni=5afd0a62ccf708.app.lhr.life&fp=chrome#US-5afd0a62
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@songs-supporters-higher-connecticut.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=songs-supporters-higher-connecticut.trycloudflare.com&path=%2F&sni=songs-supporters-higher-connecticut.trycloudflare.com&fp=chrome#US-songs-su
