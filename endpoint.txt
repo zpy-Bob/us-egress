@@ -1,2 +1,2 @@
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@178ff29a99dc25.app.lhr.life:443?encryption=none&security=tls&type=ws&host=178ff29a99dc25.app.lhr.life&path=%2F&sni=178ff29a99dc25.app.lhr.life&fp=chrome#US-178ff29a
-vless://9e0c044b-1337-4e23-9548-3b403b01de86@shoe-nextel-aspects-raise.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=shoe-nextel-aspects-raise.trycloudflare.com&path=%2F&sni=shoe-nextel-aspects-raise.trycloudflare.com&fp=chrome#US-shoe-nex
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@18825fb376d0d8.app.lhr.life:443?encryption=none&security=tls&type=ws&host=18825fb376d0d8.app.lhr.life&path=%2F&sni=18825fb376d0d8.app.lhr.life&fp=chrome#US-18825fb3
+vless://9e0c044b-1337-4e23-9548-3b403b01de86@conservative-custody-fuel-edgar.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=conservative-custody-fuel-edgar.trycloudflare.com&path=%2F&sni=conservative-custody-fuel-edgar.trycloudflare.com&fp=chrome#US-conserva
