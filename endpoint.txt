@@ -1,2 +1,2 @@
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@6f9751c0cb8094.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6f9751c0cb8094.app.lhr.life&path=%2F&sni=6f9751c0cb8094.app.lhr.life&fp=chrome#US-6f9751c0
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@solar-dentists-endif-lite.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=solar-dentists-endif-lite.trycloudflare.com&path=%2F&sni=solar-dentists-endif-lite.trycloudflare.com&fp=chrome#US-solar-de
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@2a5419cc721334.app.lhr.life:443?encryption=none&security=tls&type=ws&host=2a5419cc721334.app.lhr.life&path=%2F&sni=2a5419cc721334.app.lhr.life&fp=chrome#US-2a5419cc
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@warren-vegetarian-boulder-victorian.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=warren-vegetarian-boulder-victorian.trycloudflare.com&path=%2F&sni=warren-vegetarian-boulder-victorian.trycloudflare.com&fp=chrome#US-warren-v
