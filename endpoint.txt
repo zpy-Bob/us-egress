@@ -1,2 +1,2 @@
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@6588110f12263f.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6588110f12263f.app.lhr.life&path=%2F&sni=6588110f12263f.app.lhr.life&fp=chrome#US-6588110f
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@flux-university-issue-territory.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=flux-university-issue-territory.trycloudflare.com&path=%2F&sni=flux-university-issue-territory.trycloudflare.com&fp=chrome#US-flux-uni
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@8546962f82f37b.app.lhr.life:443?encryption=none&security=tls&type=ws&host=8546962f82f37b.app.lhr.life&path=%2F&sni=8546962f82f37b.app.lhr.life&fp=chrome#US-8546962f
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@motivation-prep-musician-milk.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=motivation-prep-musician-milk.trycloudflare.com&path=%2F&sni=motivation-prep-musician-milk.trycloudflare.com&fp=chrome#US-motivati
