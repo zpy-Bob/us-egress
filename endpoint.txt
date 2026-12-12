@@ -1,2 +1,2 @@
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@e271831c8253c0.app.lhr.life:443?encryption=none&security=tls&type=ws&host=e271831c8253c0.app.lhr.life&path=%2F&sni=e271831c8253c0.app.lhr.life&fp=chrome#US-e271831c
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@often-reserves-marine-survivors.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=often-reserves-marine-survivors.trycloudflare.com&path=%2F&sni=often-reserves-marine-survivors.trycloudflare.com&fp=chrome#US-often-re
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@5d0f4ec2aca0d7.app.lhr.life:443?encryption=none&security=tls&type=ws&host=5d0f4ec2aca0d7.app.lhr.life&path=%2F&sni=5d0f4ec2aca0d7.app.lhr.life&fp=chrome#US-5d0f4ec2
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@convenience-volume-theft-redeem.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=convenience-volume-theft-redeem.trycloudflare.com&path=%2F&sni=convenience-volume-theft-redeem.trycloudflare.com&fp=chrome#US-convenie
