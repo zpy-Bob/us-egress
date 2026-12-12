@@ -1,2 +1,2 @@
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@5d0f4ec2aca0d7.app.lhr.life:443?encryption=none&security=tls&type=ws&host=5d0f4ec2aca0d7.app.lhr.life&path=%2F&sni=5d0f4ec2aca0d7.app.lhr.life&fp=chrome#US-5d0f4ec2
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@convenience-volume-theft-redeem.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=convenience-volume-theft-redeem.trycloudflare.com&path=%2F&sni=convenience-volume-theft-redeem.trycloudflare.com&fp=chrome#US-convenie
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@6588110f12263f.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6588110f12263f.app.lhr.life&path=%2F&sni=6588110f12263f.app.lhr.life&fp=chrome#US-6588110f
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@flux-university-issue-territory.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=flux-university-issue-territory.trycloudflare.com&path=%2F&sni=flux-university-issue-territory.trycloudflare.com&fp=chrome#US-flux-uni
