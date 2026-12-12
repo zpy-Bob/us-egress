@@ -1,2 +1,2 @@
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@8546962f82f37b.app.lhr.life:443?encryption=none&security=tls&type=ws&host=8546962f82f37b.app.lhr.life&path=%2F&sni=8546962f82f37b.app.lhr.life&fp=chrome#US-8546962f
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@motivation-prep-musician-milk.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=motivation-prep-musician-milk.trycloudflare.com&path=%2F&sni=motivation-prep-musician-milk.trycloudflare.com&fp=chrome#US-motivati
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@2f7a1d8e836d25.app.lhr.life:443?encryption=none&security=tls&type=ws&host=2f7a1d8e836d25.app.lhr.life&path=%2F&sni=2f7a1d8e836d25.app.lhr.life&fp=chrome#US-2f7a1d8e
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@moments-terrorists-motels-town.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=moments-terrorists-motels-town.trycloudflare.com&path=%2F&sni=moments-terrorists-motels-town.trycloudflare.com&fp=chrome#US-moments-
