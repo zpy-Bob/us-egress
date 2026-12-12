@@ -1,2 +1,2 @@
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@6fae405ac50153.app.lhr.life:443?encryption=none&security=tls&type=ws&host=6fae405ac50153.app.lhr.life&path=%2F&sni=6fae405ac50153.app.lhr.life&fp=chrome#US-6fae405a
-vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@frequently-cashiers-marker-stories.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=frequently-cashiers-marker-stories.trycloudflare.com&path=%2F&sni=frequently-cashiers-marker-stories.trycloudflare.com&fp=chrome#US-frequent
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@bb34002f0f3bea.app.lhr.life:443?encryption=none&security=tls&type=ws&host=bb34002f0f3bea.app.lhr.life&path=%2F&sni=bb34002f0f3bea.app.lhr.life&fp=chrome#US-bb34002f
+vless://5c6632eb-c394-4210-8c00-bfbe46c19f75@draft-regard-liquid-customers.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=draft-regard-liquid-customers.trycloudflare.com&path=%2F&sni=draft-regard-liquid-customers.trycloudflare.com&fp=chrome#US-draft-re
